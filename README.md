@@ -49,6 +49,7 @@ curl -fsSL https://raw.githubusercontent.com/BlocksOrg/skills/main/install.sh | 
 | Skill | What it does |
 | --- | --- |
 | [`blocks-api`](skills/blocks-api/SKILL.md) | Fetch an existing Blocks session by ID, read its plan and transcript as an overview, and drill into tool calls when more detail is needed. Requires `BLOCKS_API_KEY`. |
+| [`communicatewithsession`](skills/communicatewithsession/SKILL.md) | Chat with another Blocks session: given a session ID and an intent (e.g. "see which design is better"), message that session's agent, wait for its replies, and report the outcome. Requires `BLOCKS_API_KEY`. |
 
 ## Verify
 
